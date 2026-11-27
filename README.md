@@ -1,7 +1,6 @@
 # annotation-cli
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-annotation-cli)](https://pypi.org/project/trysac-annotation-cli/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-annotation-cli)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u227-annotation-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u227-annotation-cli/actions/workflows/ci.yml)
 
 Label model outputs in the terminal with single-key choices, undo, resumable append-only JSONL storage, safe display of untrusted text and Cohen's kappa agreement
@@ -12,10 +11,12 @@ Teams that evaluate model outputs need human labels, but spreadsheets lose conte
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-annotation-cli
+pip install "git+https://github.com/Trysac/u227-annotation-cli"
 # or
-uv add trysac-annotation-cli
+uv add "git+https://github.com/Trysac/u227-annotation-cli"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
