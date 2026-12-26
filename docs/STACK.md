@@ -11,7 +11,7 @@
 | ruff | Lint and format gate in the repository tooling. |
 | mypy (strict) | Type-check gate; the package ships `py.typed`. |
 | gitleaks | Secret scanning in the repository gates. |
-| GitHub Actions + Dependabot | CI and dependency updates for the repository. |
+| GitHub Actions | CI. |
 
 ## Discarded
 
